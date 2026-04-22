@@ -1,0 +1,18 @@
+---
+description: Ask user when a prompt conflicts with goals or changes core idea
+alwaysApply: true
+---
+
+# Prompt Validation
+
+**When the user's request seems against project goals** (e.g. allowing fake data, dropping verification, breaking environment isolation):
+- State which goal it conflicts with.
+- Ask: "Is this intentional, or should we keep the current goal?"
+- Do not implement the conflicting change until the user confirms.
+
+**When the request would change the core idea** (e.g. product is no longer a car diary, or "data must be legit" is relaxed):
+- Briefly state how the core idea would change.
+- Ask: "Is this an intentional pivot?"
+- Do not implement until the user confirms.
+
+Reference: AGENTS.md.

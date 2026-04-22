@@ -1,0 +1,13 @@
+# Flutter
+.dart_tool/
+.packages
+build/
+*.iml
+.idea/
+*.ipr
+*.iws
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# OS
+.DS_Store

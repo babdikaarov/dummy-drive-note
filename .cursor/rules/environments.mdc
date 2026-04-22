@@ -1,0 +1,12 @@
+---
+description: Dev, staging, production fully isolated
+globs: "**/docker*.{yml,yaml}", "**/.env*", "**/config/**"
+alwaysApply: false
+---
+
+# Environments
+
+- **Three environments**: development, staging, production. Fully isolated (separate config, DB, secrets, asset storage).
+- **Development**: Local; assets in local folder (no S3). Each app/backend in its own folder with own git.
+- **Staging**: Mirrors production topology (Nginx, Docker, Postgres, S3 or staging bucket) for testing.
+- **Production**: Nginx, Docker, PostgreSQL, S3 for assets. No shared credentials or DB with dev/staging.

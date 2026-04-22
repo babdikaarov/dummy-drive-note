@@ -1,0 +1,70 @@
+openapi: 3.1.0
+info:
+  title: KZRN Partner API
+  version: 0.1.0
+  description: Public integration surface for partner and business workflows.
+servers:
+  - url: http://localhost:8080
+paths:
+  /api/business/cars/{id}:
+    get:
+      summary: Get car profile for an authorized business workflow
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+        - in: header
+          name: X-Business-ID
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Car profile
+  /api/business/cars/{id}/timeline:
+    get:
+      summary: Get a car timeline for an authorized business workflow
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+        - in: header
+          name: X-Business-ID
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Timeline data
+  /api/business/service-events:
+    post:
+      summary: Create a business-verified service event
+      parameters:
+        - in: header
+          name: X-Business-ID
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+      responses:
+        '201':
+          description: Created
+  /api/business/engine-hours:
+    post:
+      summary: Create a business-verified engine-hours reading
+      parameters:
+        - in: header
+          name: X-Business-ID
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+      responses:
+        '201':
+          description: Created

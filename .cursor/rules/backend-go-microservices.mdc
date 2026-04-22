@@ -1,0 +1,13 @@
+---
+description: Backend — Go microservices, scalable structure
+globs: backend/**/*.go
+alwaysApply: false
+---
+
+# Backend (Go Microservices)
+
+- **Language**: Go. **Style**: Scalable microservices conventions (clear service boundaries, internal APIs, shared libs where needed).
+- **Infra**: Nginx proxy, Docker, PostgreSQL. Assets: S3 in production, local folder in dev.
+- **Environments**: Dev, staging, production fully isolated (config, DB, secrets).
+- **Data integrity**: Design APIs and storage so service/repair/parts data can be attributed (e.g. service provider, user, timestamps); avoid allowing fabrication of history. See car-business-logic skill.
+- **Public API**: Third-party-facing APIs must be documented in the API docs app; document only possible integrations, not full core API.

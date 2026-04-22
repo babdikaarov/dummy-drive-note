@@ -1,0 +1,10 @@
+---
+description: All car and service data must be legit and verifiable
+alwaysApply: true
+---
+
+# Data Integrity (Legit Data)
+
+- **Principle**: Tracked data (engine hours, services, parts, oil, tires, repairs) must be **legit**—not made up. It should be attributable and, where possible, verifiable (e.g. by service provider, receipt, device/VIN).
+- **Design**: Prefer writes that are tied to an actor (user, business) and context (e.g. scan, appointment). Avoid flows that let users or businesses arbitrarily create or edit historical records without business rules or audit.
+- **Value**: This protects the product’s value for resale and for selling/sharing data.

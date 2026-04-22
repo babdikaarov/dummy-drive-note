@@ -1,0 +1,12 @@
+---
+description: CRM web app — Vite, React, FCD, Tailwind, Ant Design
+globs: crm/**/*
+alwaysApply: false
+---
+
+# CRM (Business Back-Office)
+
+- **Stack**: Vite, React, Tailwind CSS, Ant Design. Only open-source packages.
+- **Architecture**: FCD (Feature-Sliced Design). Organize by features/slices; follow FCD layers (app, processes, pages, features, entities, shared).
+- **UI**: Ant Design as primary component library; Tailwind for layout and custom styling.
+- Used by service businesses; keep flows simple for low-skill users.

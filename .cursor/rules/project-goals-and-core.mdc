@@ -1,0 +1,13 @@
+---
+description: KZRN project goals and core idea; never contradict without user confirmation
+alwaysApply: true
+---
+
+# Project Goals and Core Idea
+
+- **Core idea**: KZRN is a car diary / car service tracker. Data must be **legit** (verifiable, not made up). Value: maintenance, resale history, and data as a product.
+- **Consumers**: Car owners (user app), service businesses (service app + CRM), third parties (public API only).
+- **UX**: Intuitive for broad ages and low technical skill; avoid complex flows.
+- **QR**: User ↔ business and user ↔ user flows; configurable templates for selective info.
+- **Environments**: Dev, staging, production fully isolated.
+- Before implementing anything that **contradicts** these goals or **changes the core idea**, ask the user to confirm. See AGENTS.md for exact wording.

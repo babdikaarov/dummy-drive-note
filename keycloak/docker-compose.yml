@@ -1,0 +1,11 @@
+# Run from this directory: docker compose up -d
+# Or from repo root: docker compose -f keycloak/docker-compose.yml up -d
+services:
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.0.7
+    ports:
+      - "${KEYCLOAK_PORT:-8180}:8080"
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: ${KC_BOOTSTRAP_ADMIN_USERNAME:-admin}
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KC_BOOTSTRAP_ADMIN_PASSWORD:-admin}
+    command: start-dev

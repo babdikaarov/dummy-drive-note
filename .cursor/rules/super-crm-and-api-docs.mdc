@@ -1,0 +1,10 @@
+---
+description: Super CRM and public API documentation app
+globs: super-crm/**/*, "**/api-docs/**"
+alwaysApply: false
+---
+
+# Super CRM and API Docs
+
+- **Super CRM**: Dedicated web app for support, analytics, and controlling the whole ecosystem ("big brother"). Own folder; stack TBD but aligned with ecosystem; own git history.
+- **API docs app**: Dedicated web app documenting how third parties can integrate (commercial/partner). Document **only possible interactions** (public integration surface), not the full core API. Keep internal/core APIs out of public docs.

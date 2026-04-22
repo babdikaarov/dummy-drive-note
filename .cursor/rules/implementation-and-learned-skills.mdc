@@ -1,0 +1,16 @@
+---
+description: Document implemented logic and add learned skills after successful implementation
+alwaysApply: true
+---
+
+# Implementation Documentation and Learned Skills
+
+**After implementing new or researched logic:**
+
+1. **Document** in `docs/implementation-log.md` (or the relevant docs area): what was implemented, where (app/service/file), and the main design choice.
+2. **Learned skills**: If the solution came from research or a non-obvious pattern, add or update:
+   - A project skill under `.cursor/skills/` (e.g. a new SKILL.md or an update to an existing one), or
+   - A section in `docs/learned-skills.md` (or similar) so future agents can reuse it.
+3. Keep entries concise: enough for an agent to find and apply the pattern later.
+
+This keeps agent context up to date and avoids re-researching the same logic.

@@ -1,0 +1,13 @@
+---
+description: Flutter mobile apps (user app, service app) conventions
+globs: user-app/**/*.dart, service-app/**/*.dart
+alwaysApply: false
+---
+
+# Flutter Mobile Apps
+
+- **user-app/**: Car owners. **service-app/**: Business staff (field).
+- Use Flutter; only open-source packages.
+- Structure: clear feature/screen separation; shared code in common packages or folders as agreed.
+- QR: Support scanning and generating QR codes; respect configurable templates (selective information). See `.cursor/skills/qr-flows/` for flows.
+- UX: Intuitive for broad ages and low technical skill; simple flows, avoid complex logic in the UI.
